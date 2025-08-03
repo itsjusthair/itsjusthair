@@ -1,6 +1,6 @@
 ## Hi, I'm Hai 👋
 
-<h3 align="left">Junior in Data Science and AI @ HUST</h3>
+<h3 align="left">Senior Undergraduate in Data Science and AI @ HUST</h3>
 
 📫 How to reach me **tuanhai1304@gmail.com**
 
