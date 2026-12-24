@@ -2,6 +2,8 @@
 
 <h3 align="left">Senior Undergraduate in Data Science and AI @ HUST</h3>
 
+🌐 Portfolio: **[king17pvp.github.io](https://king17pvp.github.io/)** ([research](https://king17pvp.github.io/) · [engineering](https://king17pvp.github.io/engineering/))
+
 📫 How to reach me **tuanhai1304@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
