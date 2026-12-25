@@ -6,7 +6,6 @@
 
 <p align="left">
   <a href="https://itsjusthair.github.io/"><img src="https://img.shields.io/badge/Portfolio-2b52c8?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://itsjusthair.github.io/engineering/"><img src="https://img.shields.io/badge/Engineering-2b52c8?style=for-the-badge" alt="Engineering" /></a>
   <a href="https://www.linkedin.com/in/ta-hai/"><img src="https://img.shields.io/badge/LinkedIn-444c56?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:tuanhai1304@gmail.com"><img src="https://img.shields.io/badge/Email-444c56?style=for-the-badge" alt="Email" /></a>
 </p>
