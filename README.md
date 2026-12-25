@@ -14,42 +14,13 @@
 <h3 align="left">About me</h3>
 
 <p align="left">
-  I wrote my thesis at Hanoi University of Science and Technology on explaining the predictions of language models. At Viettel Telecom, I built a 6,000-hour Vietnamese speech corpus and compared four voice cloning models, and I am interested in:
+  I wrote my thesis at Hanoi University of Science and Technology on explaining the predictions of language models. At Viettel Telecom, I built a 6,000-hour Vietnamese speech corpus and compared four voice cloning models. I am interested in:
 </p>
 
 <ul>
   <li><strong>Speech AI:</strong> speech synthesis and voice cloning, representation learning, spoken language models and speech recognition.</li>
   <li><strong>Efficient and trustworthy deep learning:</strong> interpretability and fast inference.</li>
 </ul>
-
-<h3 align="left">Thesis and projects</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">What it is</th>
-      <th align="left">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>FCG-Grad</strong><br />Undergraduate thesis, 2026</td>
-      <td>Scores how much each word drove a language model's prediction, giving credit only when the prediction moved. Over 400× faster than Discretized Integrated Gradients.</td>
-      <td><a href="https://itsjusthair.github.io/files/fcg-grad-thesis.pdf">Thesis</a> · <a href="https://github.com/king17pvp/fcg-grad">Code</a></td>
-    </tr>
-    <tr>
-      <td><strong>Biomedical retrieval</strong><br />Team of four, 2025</td>
-      <td>A retriever and reranker trained on LLM-written queries, with no human labels. Averaged 0.477 nDCG@10 on five benchmarks. I did the planning, data generation and reranker training.</td>
-      <td><a href="https://itsjusthair.github.io/files/biomedical-retrieval-report.pdf">Report</a> · <a href="https://github.com/king17pvp/biomed-ir-synthesis">Code</a></td>
-    </tr>
-    <tr>
-      <td><strong>Contrastive pretraining on synthetic chest X-rays</strong><br />Team of four, 2025</td>
-      <td>Tests whether generated X-rays can stand in for real ones when labels are scarce. Synthetic images alone gained 7 to 13 F1 points over training from scratch. I built the ACGAN and worked on evaluating the synthetic images.</td>
-      <td><a href="https://itsjusthair.github.io/files/chest-xray-report.pdf">Report</a></td>
-    </tr>
-  </tbody>
-</table>
 
 <h3 align="left">Tools I use</h3>
 
